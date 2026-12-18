@@ -1,8 +1,8 @@
 {
-  "versionCode": 288,
-  "versionName": "ctl-2026-11-04.2",
-  "buildTag": "ctl-2026-11-04.2",
-  "updateLog": "补锁在途保护完善：被「本机补锁在途」拦下不解锁时，安排延迟复评——补锁落定后若人仍保持连接且信号未显示离开（已走回车边），自动补一次解锁；断线即取消，真走远场景补锁照常落定。",
-  "apkUrl": "https://github.com/jxwangli/WulingiOS/releases/tag/ctl-2026-11-04.2",
+  "versionCode": 289,
+  "versionName": "ctl-2026-11-04.3",
+  "buildTag": "ctl-2026-11-04.3",
+  "updateLog": "借鉴 BYDCar 参数设计：阈值非法自动修正、靠近/离开滞回、独立持续确认、边沿触发与冷却；新增实时信号校准和结构化判定日志；新增 16 个历史场景回归测试。保留相对基线与后台补锁链路，不照搬固定 RSSI 默认值。",
+  "apkUrl": "https://github.com/jxwangli/WulingiOS/releases/tag/ctl-2026-11-04.3",
   "forceUpdate": false
 }
