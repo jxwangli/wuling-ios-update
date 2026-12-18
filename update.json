@@ -1,8 +1,8 @@
 {
-  "versionCode": 289,
-  "versionName": "ctl-2026-11-04.3",
-  "buildTag": "ctl-2026-11-04.3",
-  "updateLog": "借鉴 BYDCar 参数设计：阈值非法自动修正、靠近/离开滞回、独立持续确认、边沿触发与冷却；新增实时信号校准和结构化判定日志；新增 16 个历史场景回归测试。保留相对基线与后台补锁链路，不照搬固定 RSSI 默认值。",
-  "apkUrl": "https://github.com/jxwangli/WulingiOS/releases/tag/ctl-2026-11-04.3",
+  "versionCode": 290,
+  "versionName": "ctl-2026-11-05.1",
+  "buildTag": "ctl-2026-11-05.1",
+  "updateLog": "三项后台稳定性改进：1) 记住已验证的本车蓝牙外设 UUID 并优先直连（系统还原/已记住/已连接），扫描只认绑定 UUID，不再凭车名；2) 离开补锁待办本地落盘，5 分钟有效、最多 3 次(10/20s 重试)，恢复前校验绑定指纹、有效期、连接/鉴权、行驶、车边信号，冷启动 8 秒观察期；3) 前后台 RSSI 改为 4 秒时间窗（最多 7 条、至少 3 条），旧样本不再误判；设置页显示有效样本与时间窗。46 个回归测试通过。",
+  "apkUrl": "https://github.com/jxwangli/WulingiOS/releases/tag/ctl-2026-11-05.1",
   "forceUpdate": false
 }
