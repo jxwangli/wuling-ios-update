@@ -1,8 +1,8 @@
 {
-  "versionCode": 290,
-  "versionName": "ctl-2026-11-05.1",
-  "buildTag": "ctl-2026-11-05.1",
-  "updateLog": "三项后台稳定性改进：1) 记住已验证的本车蓝牙外设 UUID 并优先直连（系统还原/已记住/已连接），扫描只认绑定 UUID，不再凭车名；2) 离开补锁待办本地落盘，5 分钟有效、最多 3 次(10/20s 重试)，恢复前校验绑定指纹、有效期、连接/鉴权、行驶、车边信号，冷启动 8 秒观察期；3) 前后台 RSSI 改为 4 秒时间窗（最多 7 条、至少 3 条），旧样本不再误判；设置页显示有效样本与时间窗。46 个回归测试通过。",
-  "apkUrl": "https://github.com/jxwangli/WulingiOS/releases/tag/ctl-2026-11-05.1",
+  "versionCode": 291,
+  "versionName": "ctl-2026-12-19.1",
+  "buildTag": "ctl-2026-12-19.1",
+  "updateLog": "新增液态玻璃主题（虹彩折射描边+镜面高光+柔光背景，iOS 17 可用）；全主题文字对比度保底（WCAG 主要文字≥7:1/次要≥4.5:1，玻璃再透也看得清）；美化默认主题与星光蓝并优化设置页预览；58 个测试通过。无感控车功能不变。",
+  "apkUrl": "https://github.com/jxwangli/WulingiOS/releases/tag/ctl-2026-12-19.1",
   "forceUpdate": false
 }
